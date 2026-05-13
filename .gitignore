@@ -1,0 +1,4 @@
+.env
+dns_bot.db
+__pycache__/
+venv/
